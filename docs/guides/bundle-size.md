@@ -17,9 +17,10 @@ const svgString = renderClassArrow('A', { labelOrientation: 'RIGHT' })
 | Import                               | Minified + gzipped |
 | ------------------------------------ | ------------------ |
 | `renderClassArrow`                   | 1 KB               |
+| `renderElectronicDisplaysLabel`      | 7.2 KB             |
 | `renderRefrigeratingAppliancesLabel` | 7 KB               |
 | `renderSmartphonesLabel`             | 8.3 KB             |
-| `createEnergyLabel` (all labels)     | 10.2 KB            |
+| `createEnergyLabel` (all labels)     | 11.6 KB            |
 
 The class arrow is the lightest, as it has no header with the QR code.
 

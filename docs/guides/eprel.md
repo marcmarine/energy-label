@@ -27,6 +27,7 @@ These product groups have a label:
 | ------------------------ | ----------------------------- |
 | Smartphones and tablets  | `smartphonestablets20231669`  |
 | Refrigerating appliances | `refrigeratingappliances2019` |
+| Electronic displays      | `electronicdisplays`          |
 
 For other product groups it throws an error. `PRODUCT_GROUPS` lists them, so you can check a product first:
 
@@ -42,7 +43,7 @@ If you already know the product group, `createEnergyLabel('refrigerating-applian
 
 ## What the data decides
 
-- **The label variant:** a refrigerating appliance with `capBottles` gets the wine storage label, and a freezer without a fridge compartment shows only the freezer capacity.
+- **The label variant:** a refrigerating appliance with `capBottles` gets the wine storage label, and a freezer without a fridge compartment shows only the freezer capacity, and a display with `energyClassHDR: 'NA'` leaves the HDR section out.
 - **The QR code:** it links to the product in EPREL, with the same URL as the official labels. Without `eprelRegistrationNumber`, it links to the product group page.
 
 ## From the browser

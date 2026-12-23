@@ -1,4 +1,5 @@
 import type { ArrowData } from './templates/ArrowTemplate'
+import type { ElectronicDisplaysData } from './templates/ElectronicDisplaysTemplate'
 import type {
   HouseholdFridgesAndFreezersData,
   WineStorageAppliancesData,
@@ -31,6 +32,7 @@ export interface EnergyLabelBaseData extends EnergyClassData {
 
 export type {
   ArrowData,
+  ElectronicDisplaysData,
   HouseholdFridgesAndFreezersData,
   SmartphonesAndTabletsData,
   WineStorageAppliancesData,
@@ -40,6 +42,7 @@ export type TemplateName = keyof TemplatesData
 
 export interface TemplatesData {
   arrow: ArrowData
+  'electronic-displays': ElectronicDisplaysData
   'refrigerating-appliances':
     | WineStorageAppliancesData
     | HouseholdFridgesAndFreezersData

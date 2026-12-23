@@ -46,4 +46,9 @@ export const PRODUCT_GROUPS: Record<ProductName, GroupInformation> = {
     name: 'Refrigerating appliances',
     regulation: '2019/2016',
   },
+  'electronic-displays': {
+    urlCode: 'electronicdisplays',
+    name: 'Electronic displays',
+    regulation: '2019/2013',
+  },
 }

@@ -24,6 +24,7 @@ describe('Data validation', () => {
     ['smartphones', 'repeatedFreeFallReliabilityClass', 'F', 'A, B, C, D, E'],
     ['refrigerating-appliances', 'energyClass', 'H', 'A, B, C, D, E, F, G'],
     ['refrigerating-appliances', 'noiseClass', 'E', 'A, B, C, D'],
+    ['electronic-displays', 'energyClassHDR', 'H', 'A, B, C, D, E, F, G, NA'],
     ['smartphones', 'flagOrigin', 'eu', 'EU, UK'],
     ['refrigerating-appliances', 'flagOrigin', 'GB', 'EU, UK'],
   ])('should throw on an invalid %s %s', (template, field, value, expected) => {

@@ -1,10 +1,12 @@
 import type {
+  ElectronicDisplaysData,
   EnergyClass,
   HouseholdFridgesAndFreezersData,
   SmartphonesAndTabletsData,
   WineStorageAppliancesData,
 } from './definitions'
 import { type ArrowData, arrowTemplate } from './templates/ArrowTemplate'
+import { electronicDisplaysTemplate } from './templates/ElectronicDisplaysTemplate'
 import { refrigeratingAppliancesTemplate } from './templates/RefrigeratingAppliancesTemplate'
 import { smartphonesTemplate } from './templates/SmartphonesTemplate'
 
@@ -87,4 +89,32 @@ export function renderRefrigeratingAppliancesLabel(
   > = {},
 ): string {
   return refrigeratingAppliancesTemplate(data)
+}
+
+/**
+ * Renders the energy label for electronic displays (televisions, monitors and signage displays) as an SVG string.
+ *
+ * Unlike `createEnergyLabel('electronic-displays')`, it only bundles this label.
+ *
+ * @param {Partial<ElectronicDisplaysData>} [data={}] - Partial label data.
+ * @returns {string} A compact SVG string.
+ *
+ * @example
+ * ```typescript
+ * const svgString = renderElectronicDisplaysLabel({
+ *   energyClass: 'F',
+ *   powerOnModeSDR: 25.4,
+ *   energyClassHDR: 'G',
+ *   powerOnModeHDR: 43.5,
+ *   diagonalCm: 68.5,
+ *   diagonalInch: 27,
+ *   resolutionHorizontalPixels: 3840,
+ *   resolutionVerticalPixels: 2160
+ * })
+ * ```
+ */
+export function renderElectronicDisplaysLabel(
+  data: Partial<ElectronicDisplaysData> = {},
+): string {
+  return electronicDisplaysTemplate(data)
 }

@@ -42,7 +42,7 @@ const svgString = renderSmartphonesLabel()
 - Compatible with **any JavaScript framework**, including **React**, **Vue**, **Svelte**, **Angular**, and more.
 
 > [!NOTE]
-> It is currently available for smartphones and tablets, refrigerating appliances (household fridges and freezers, and wine storage appliances) and class arrows. More templates will be added gradually.
+> It is currently available for smartphones and tablets, refrigerating appliances (household fridges and freezers, and wine storage appliances), electronic displays (televisions, monitors and signage displays) and class arrows. More templates will be added gradually.
 
 ## Installation
 
@@ -105,7 +105,7 @@ const label = createEnergyLabelFromEprel(product)
 > [!TIP]
 > Set `CORS_ORIGIN` to your site's origin so other sites can't use your proxy from their pages.
 
-The data also decides the variant of the label: a refrigerating appliance with `capBottles` gets the wine storage label, and a freezer without a fridge compartment shows only the freezer capacity.
+The data also decides the variant of the label: a refrigerating appliance with `capBottles` gets the wine storage label, and a freezer without a fridge compartment shows only the freezer capacity, and a display with `energyClassHDR: 'NA'` leaves the HDR section out.
 
 The QR code links to the product in EPREL, with the same URL as the official labels. Without `eprelRegistrationNumber`, it links to the product group page.
 
@@ -220,9 +220,10 @@ const svgString = renderClassArrow('A', { labelOrientation: 'RIGHT' })
 | Import                               | Minified + gzipped |
 | ------------------------------------ | ------------------ |
 | `renderClassArrow`                   | 1 KB               |
+| `renderElectronicDisplaysLabel`      | 7.2 KB             |
 | `renderRefrigeratingAppliancesLabel` | 7 KB               |
 | `renderSmartphonesLabel`             | 8.3 KB             |
-| `createEnergyLabel` (all labels)     | 10.2 KB            |
+| `createEnergyLabel` (all labels)     | 11.6 KB            |
 
 The class arrow is the lightest, as it has no header with the QR code.
 

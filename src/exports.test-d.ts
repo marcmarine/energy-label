@@ -23,7 +23,10 @@ describe('Public types', () => {
       WineStorageAppliancesData | HouseholdFridgesAndFreezersData
     >()
     expectTypeOf<TemplateName>().toEqualTypeOf<
-      'arrow' | 'refrigerating-appliances' | 'smartphones'
+      | 'arrow'
+      | 'electronic-displays'
+      | 'refrigerating-appliances'
+      | 'smartphones'
     >()
     expectTypeOf<
       SmartphonesAndTabletsData['energyClass']

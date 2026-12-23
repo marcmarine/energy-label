@@ -35,14 +35,16 @@ describe('EnergyLabel', () => {
     }
   })
 
-  it.each(['arrow', 'smartphones', 'refrigerating-appliances'] as const)(
-    'should generate well-formed SVG for %s',
-    (template) => {
-      const svg = new EnergyLabel(template).toString()
+  it.each([
+    'arrow',
+    'smartphones',
+    'refrigerating-appliances',
+    'electronic-displays',
+  ] as const)('should generate well-formed SVG for %s', (template) => {
+    const svg = new EnergyLabel(template).toString()
 
-      expect(() => optimize(svg)).not.toThrow()
-    },
-  )
+    expect(() => optimize(svg)).not.toThrow()
+  })
 
   it('should escape user-provided text', () => {
     const label = new EnergyLabel('smartphones', {
@@ -66,7 +68,12 @@ describe('EnergyLabel', () => {
     expect(svg).toContain('>Smith  Co<')
   })
 
-  it.each(['arrow', 'smartphones', 'refrigerating-appliances'] as const)(
+  it.each([
+    'arrow',
+    'smartphones',
+    'refrigerating-appliances',
+    'electronic-displays',
+  ] as const)(
     'should not use ids, so several %s labels can share a page',
     (template) => {
       for (const flagOrigin of ['EU', 'UK'] as const) {

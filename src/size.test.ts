@@ -47,6 +47,21 @@ const BUDGETS: {
     data: { ...BASE, capRefrNet: 200, capFreezeNet: 80, noise: 30 },
     maxBytes: 9_450,
   },
+  {
+    name: 'electronic displays',
+    template: 'electronic-displays',
+    data: {
+      ...BASE,
+      energyClassHDR: 'G',
+      powerOnModeSDR: 25.4,
+      powerOnModeHDR: 43.5,
+      diagonalCm: 68.5,
+      diagonalInch: 27,
+      resolutionHorizontalPixels: 3840,
+      resolutionVerticalPixels: 2160,
+    },
+    maxBytes: 11_000,
+  },
 ]
 
 describe('Output size', () => {
@@ -63,7 +78,7 @@ describe('Output size', () => {
 /**
  * Importing one render function from the package entry must only bundle that template and what it draws,
  * so projects that use a single label don't ship the others. `excludes` lists markers of code that must be left out:
- * the QR code encoder and EPREL links (header), `kWh` (refrigerating appliances), `IPXY` (smartphones).
+ * the QR code encoder and EPREL links (header), `kWh/annum` (refrigerating appliances), `kWh/1000h` (displays), `IPXY` (smartphones).
  * Budgets are minified bytes, about 10% over the current size.
  */
 const BUNDLES: {
@@ -92,7 +107,13 @@ const BUNDLES: {
   {
     name: 'refrigerating appliances',
     exportName: 'renderRefrigeratingAppliancesLabel',
-    excludes: ['IPXY'],
+    excludes: ['IPXY', 'kWh/1000h'],
+    maxBytes: 19_000,
+  },
+  {
+    name: 'electronic displays',
+    exportName: 'renderElectronicDisplaysLabel',
+    excludes: ['IPXY', 'kWh/annum'],
     maxBytes: 19_000,
   },
 ]

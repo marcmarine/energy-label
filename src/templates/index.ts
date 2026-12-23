@@ -1,5 +1,6 @@
 import type { TemplateName, TemplatesData } from '../definitions'
 import { arrowTemplate } from './ArrowTemplate'
+import { electronicDisplaysTemplate } from './ElectronicDisplaysTemplate'
 import { refrigeratingAppliancesTemplate } from './RefrigeratingAppliancesTemplate'
 import { smartphonesTemplate } from './SmartphonesTemplate'
 
@@ -8,6 +9,7 @@ export type Template<T> = (data: Partial<T>) => string
 
 const templates: { [K in TemplateName]: Template<TemplatesData[K]> } = {
   arrow: arrowTemplate,
+  'electronic-displays': electronicDisplaysTemplate,
   'refrigerating-appliances': refrigeratingAppliancesTemplate,
   smartphones: smartphonesTemplate,
 }

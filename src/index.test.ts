@@ -12,6 +12,7 @@ describe('Index', () => {
       'EnergyLabel',
       'PRODUCT_GROUPS',
       'renderClassArrow',
+      'renderElectronicDisplaysLabel',
       'renderRefrigeratingAppliancesLabel',
       'renderSmartphonesLabel',
       'toDataURL',

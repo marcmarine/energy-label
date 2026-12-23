@@ -8,6 +8,7 @@ import { appendTo, download, toDataURL } from './utils'
 
 export type {
   ArrowData,
+  ElectronicDisplaysData,
   EnergyClass,
   FlagOriginData,
   FreeFallReliabilityClass,
