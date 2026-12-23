@@ -1,3 +1,10 @@
+# [1.3.0](https://github.com/marcmarine/energy-label/compare/v1.2.0...v1.3.0) (2026-12-23)
+
+
+### Features
+
+* Add electronic displays label ([b34c931](https://github.com/marcmarine/energy-label/commit/b34c93139f86ab949898af044520d22f706353a3))
+
 # [1.2.0](https://github.com/marcmarine/energy-label/compare/v1.1.0...v1.2.0) (2026-11-26)
 
 
